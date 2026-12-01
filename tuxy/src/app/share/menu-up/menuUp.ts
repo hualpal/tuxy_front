@@ -12,5 +12,7 @@ export class MenuUp {
   hasInteracted = signal(false);
   updateMenu = viewChild<Menu<string>>('updateMenu');
 
+ // bordadosMenu = viewChild<Menu<string>>('bordadosMenu');
 
+  menuRopa = viewChild<Menu<string>>('menuRopa');
 }
