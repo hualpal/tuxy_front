@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "Moduley";
+  font-style: normal;
+  font-weight: normal;
+  src: local("?"), url("/fonts/Moduley.woff") format("woff"), url("/fonts/Moduley.woff") format("truetype");
+}
+
+.lobster-regular{
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}

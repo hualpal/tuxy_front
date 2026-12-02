@@ -1,8 +1,8 @@
 <div ngMenu class="material-menu" (mouseover)="hasInteracted.set(true)" (focusin)="hasInteracted.set(true)" >
   <ng-template ngMenuContent>
-    <span id="security-label" class="heading">TUXY.ME</span>
+    <!--<span id="security-label" class="heading">TUXY.ME</span>-->
     <div role="group" aria-labelledby="security-label">
-      <div ngMenuItem value="Change password">
+      <div ngMenuItem value="Bordados">
         <span class="icon material-symbols-outlined" translate="no" aria-hidden="true" >thread_unread</span>
         <span class="label">Bordados</span>
       </div>
@@ -17,22 +17,26 @@
         cdkAttachPopoverAsChild >
         <div ngMenu #menuRopa="ngMenu">
           <ng-template ngMenuContent>
-            <div ngMenuItem value="Email address">
-              <span class="icon material-symbols-outlined" translate="no" aria-hidden="true">Man</span>
+            <div ngMenuItem value="Caballeros">
+              <span class="icon material-symbols-outlined" translate="no" aria-hidden="true">face</span>
               <span class="label">Caballero</span>
             </div>
-            <div ngMenuItem value="Phone number">
-              <span class="icon material-symbols-outlined" translate="no" aria-hidden="true">Woman</span>
+            <div ngMenuItem value="Damas">
+              <span class="icon material-symbols-outlined" translate="no" aria-hidden="true">face_3</span>
               <span class="label">Dama</span>
             </div>
-            <div ngMenuItem value="Password">
-              <span class="icon material-symbols-outlined" translate="no" aria-hidden="true" >Children</span>
+            <div ngMenuItem value="Niños">
+              <span class="icon material-symbols-outlined" translate="no" aria-hidden="true" >child_care</span>
               <span class="label">Niños</span>
             </div>
           </ng-template>
         </div>
       </ng-template>
-    </div>-
+    </div>
+    <div ngMenuItem value="Dónde es?">
+      <span class="icon material-symbols-outlined" translate="no" aria-hidden="true" >place</span>
+      <span class="label">¿Dónde es?</span>
+    </div>
     <!--<div role="group" aria-labelledby="security-label">
       <div ngMenuItem value="Change password">
         <span class="icon material-symbols-outlined" translate="no" aria-hidden="true" >lock_open</span>
